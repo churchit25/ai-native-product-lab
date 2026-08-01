@@ -1,0 +1,35 @@
+name: Validate agent system
+
+on:
+  pull_request:
+    paths:
+      - "AGENTS.md"
+      - ".agents/**"
+      - ".github/agents/**"
+      - ".github/instructions/**"
+      - "apps/*/AGENTS.md"
+      - "scripts/validate-agent-system.mjs"
+      - "scripts/validate-skills.py"
+      - "package.json"
+  push:
+    branches: [main]
+    paths:
+      - "AGENTS.md"
+      - ".agents/**"
+      - ".github/agents/**"
+      - ".github/instructions/**"
+      - "apps/*/AGENTS.md"
+      - "scripts/validate-agent-system.mjs"
+      - "scripts/validate-skills.py"
+      - "package.json"
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/validate-agent-system.mjs
+      - run: python3 scripts/validate-skills.py

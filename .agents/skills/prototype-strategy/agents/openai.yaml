@@ -1,0 +1,4 @@
+interface:
+  display_name: "Prototype Strategy"
+  short_description: "Choose differentiated prototype direction"
+  default_prompt: "Use $prototype-strategy to define a differentiated solution direction and the smallest useful prototype expression."

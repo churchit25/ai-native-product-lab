@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 2,
+  "slug": "household-financial-tradeoffs",
+  "name": "Household Financial Tradeoffs",
+  "projectType": "product-experiment",
+  "description": "Compare how one fictional household’s fixed monthly capacity changes debt, emergency savings, and a near-term goal.",
+  "keywords": [
+    "financial guidance",
+    "household",
+    "tradeoffs",
+    "scenario planning"
+  ],
+  "createdAt": "2026-07-14",
+  "updatedAt": "2026-07-17",
+  "projectStatus": "active",
+  "lifecycleStage": "prototype-review",
+  "currentGate": "prototype-readiness-decision",
+  "prototypeStatus": "functional-review",
+  "validationStatus": "plan-accepted",
+  "nextAction": "Review the functional prototype and decide D-005.",
+  "cardImage": null,
+  "initiation": {
+    "customerStatus": "provided",
+    "customerSummary": "Households balancing emergency savings, debt, and competing near-term goals",
+    "problemStatus": "provided",
+    "problemSummary": "Generic advice does not make the consequences of tradeoffs sufficiently concrete, while personalized advice may introduce trust and regulatory concerns",
+    "hypothesisStatus": "provided",
+    "hypothesisSummary": "Exploring clearly disclosed scenarios may help households understand tradeoffs and prepare for a more informed financial conversation"
+  },
+  "run": {
+    "command": "pnpm --filter household-financial-tradeoffs dev",
+    "port": 3102,
+    "localUrl": "http://localhost:3102",
+    "deployedUrl": null
+  },
+  "links": {
+    "coversheet": "/",
+    "prototype": "/prototype",
+    "packageReadme": "product/README.md",
+    "brief": "product/brief.md",
+    "evidence": "product/evidence/evidence-log.md",
+    "decisions": "product/decisions/decision-log.md",
+    "validation": "product/validation/validation-plan.md",
+    "findings": "product/validation/findings.md"
+  }
+}

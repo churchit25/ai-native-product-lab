@@ -1,0 +1,26 @@
+[
+  {
+    "query": "Generate materially different solution directions for this approved opportunity and compare their value mechanisms and risks.",
+    "should_trigger": true
+  },
+  {
+    "query": "Define how this concept should feel meaningfully different from the category default at the moments that matter most.",
+    "should_trigger": true
+  },
+  {
+    "query": "Help choose between a storyboard, clickable prototype, and coded front end for this learning goal.",
+    "should_trigger": true
+  },
+  {
+    "query": "Synthesize these raw interviews into customer needs and an opportunity statement.",
+    "should_trigger": false
+  },
+  {
+    "query": "Build the detailed end-to-end workflow for the solution direction we already approved.",
+    "should_trigger": false
+  },
+  {
+    "query": "Critique this completed prototype and prioritize its usability defects.",
+    "should_trigger": false
+  }
+]

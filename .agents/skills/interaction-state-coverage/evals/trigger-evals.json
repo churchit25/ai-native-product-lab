@@ -1,0 +1,26 @@
+[
+  {
+    "query": "Audit this upload flow for loading, partial failure, retry, cancellation, and completion states.",
+    "should_trigger": true
+  },
+  {
+    "query": "Define the complete state model for this multi-step form before implementation.",
+    "should_trigger": true
+  },
+  {
+    "query": "We designed only the happy path. Find missing empty, error, permission, session, and recovery states.",
+    "should_trigger": true
+  },
+  {
+    "query": "Review the typography hierarchy on this static marketing page.",
+    "should_trigger": false
+  },
+  {
+    "query": "Change the headline copy in the existing empty state.",
+    "should_trigger": false
+  },
+  {
+    "query": "Frame the customer opportunity from these interview notes.",
+    "should_trigger": false
+  }
+]

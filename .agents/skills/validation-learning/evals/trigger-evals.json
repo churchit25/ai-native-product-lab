@@ -1,0 +1,26 @@
+[
+  {
+    "query": "Create a validation plan for this prototype with target participants, behavioral tasks, signals, thresholds, and confounders.",
+    "should_trigger": true
+  },
+  {
+    "query": "Define a lightweight measurement and learning loop for this pilot tied to continue, revise, or stop decisions.",
+    "should_trigger": true
+  },
+  {
+    "query": "Synthesize these research observations without mixing evidence and interpretation, then prepare decision options.",
+    "should_trigger": true
+  },
+  {
+    "query": "Choose whether this concept should be a clickable prototype or a coded application.",
+    "should_trigger": false
+  },
+  {
+    "query": "Run an accessibility review of the implemented form and assess keyboard and screen-reader barriers.",
+    "should_trigger": false
+  },
+  {
+    "query": "Write unit tests for the calculation module and fix the failing test suite.",
+    "should_trigger": false
+  }
+]

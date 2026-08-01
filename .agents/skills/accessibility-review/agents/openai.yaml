@@ -1,0 +1,4 @@
+interface:
+  display_name: "Accessibility Review"
+  short_description: "Review accessible product experiences"
+  default_prompt: "Use $accessibility-review to find and prioritize accessibility barriers in this experience."

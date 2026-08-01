@@ -1,0 +1,4 @@
+interface:
+  display_name: "Problem & Opportunity Framing"
+  short_description: "Frame evidence-backed product opportunities"
+  default_prompt: "Use $problem-opportunity-framing to turn these customer signals into a bounded opportunity."

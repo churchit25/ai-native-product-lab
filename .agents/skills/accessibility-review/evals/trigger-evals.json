@@ -1,0 +1,26 @@
+[
+  {
+    "query": "Audit this implemented checkout flow against WCAG 2.2, including keyboard, focus, errors, and screen-reader semantics.",
+    "should_trigger": true
+  },
+  {
+    "query": "Review these form designs for accessibility barriers before usability testing.",
+    "should_trigger": true
+  },
+  {
+    "query": "The modal works with a mouse; verify its focus management and keyboard interaction.",
+    "should_trigger": true
+  },
+  {
+    "query": "Critique whether this dashboard supports the target user's decision process.",
+    "should_trigger": false
+  },
+  {
+    "query": "Rewrite this empty-state copy to sound more concise.",
+    "should_trigger": false
+  },
+  {
+    "query": "Create a new onboarding workflow from this product brief.",
+    "should_trigger": false
+  }
+]

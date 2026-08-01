@@ -1,0 +1,4 @@
+interface:
+  display_name: "Interaction State Coverage"
+  short_description: "Cover interaction and system states"
+  default_prompt: "Use $interaction-state-coverage to audit this workflow for missing states and recovery paths."

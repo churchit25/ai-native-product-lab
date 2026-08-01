@@ -1,0 +1,15 @@
+{
+  "name": "@product-lab/config",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "scripts": {
+    "build": "tsc --noEmit",
+    "lint": "tsc --noEmit",
+    "typecheck": "tsc --noEmit",
+    "format": "prettier --check .",
+    "clean": "rm -rf dist"
+  }
+}

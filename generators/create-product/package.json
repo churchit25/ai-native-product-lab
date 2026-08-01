@@ -1,0 +1,11 @@
+{
+  "name": "create-product",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "create-product": "./src/index.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  }
+}

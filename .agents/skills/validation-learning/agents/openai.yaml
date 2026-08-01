@@ -1,0 +1,4 @@
+interface:
+  display_name: "Validation & Learning"
+  short_description: "Plan validation and learning decisions"
+  default_prompt: "Use $validation-learning to define a practical validation plan and decision-linked learning loop."

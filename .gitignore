@@ -1,0 +1,12 @@
+node_modules
+.turbo
+.next
+dist
+coverage
+*.tsbuildinfo
+storybook-static
+.product-lab
+.DS_Store
+import-assessments
+plans
+docs/case-studies/

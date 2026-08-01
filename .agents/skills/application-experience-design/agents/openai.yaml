@@ -1,0 +1,4 @@
+interface:
+  display_name: "Application Experience Design"
+  short_description: "Design coherent application experiences"
+  default_prompt: "Use $application-experience-design to turn this project context into a coherent application workflow."

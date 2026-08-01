@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 2,
+  "slug": "{{PROJECT_SLUG}}",
+  "name": "{{PROJECT_DISPLAY_NAME_JSON}}",
+  "projectType": "product-experiment",
+  "description": "Product Lab project in opportunity framing.",
+  "keywords": [],
+  "createdAt": "{{CREATED_DATE}}",
+  "updatedAt": "{{CREATED_DATE}}",
+  "projectStatus": "active",
+  "lifecycleStage": "opportunity-framing",
+  "currentGate": "initiation",
+  "prototypeStatus": "not-started",
+  "validationStatus": "not-started",
+  "nextAction": "{{NEXT_LEARNING_STEP_JSON}}",
+  "cardImage": null,
+  "initiation": {
+    "customerStatus": "{{CUSTOMER_STATUS_LOWER}}",
+    "customerSummary": "{{CUSTOMER_INPUT_JSON}}",
+    "problemStatus": "{{PROBLEM_STATUS_LOWER}}",
+    "problemSummary": "{{PROBLEM_INPUT_JSON}}",
+    "hypothesisStatus": "{{HYPOTHESIS_STATUS_LOWER}}",
+    "hypothesisSummary": "{{HYPOTHESIS_INPUT_JSON}}"
+  },
+  "run": {
+    "command": "pnpm --filter {{PROJECT_SLUG}} dev",
+    "port": {{PROJECT_PORT}},
+    "localUrl": "http://localhost:{{PROJECT_PORT}}",
+    "deployedUrl": null
+  },
+  "links": {
+    "coversheet": "/",
+    "prototype": null,
+    "packageReadme": "product/README.md",
+    "brief": "product/brief.md",
+    "evidence": "product/evidence/evidence-log.md",
+    "decisions": "product/decisions/decision-log.md",
+    "validation": "product/validation/validation-plan.md",
+    "findings": "product/validation/findings.md"
+  }
+}

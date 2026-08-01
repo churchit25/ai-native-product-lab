@@ -1,0 +1,26 @@
+[
+  {
+    "query": "Design the end-to-end intake workspace for this product brief, including navigation and the primary workflow.",
+    "should_trigger": true
+  },
+  {
+    "query": "Turn these requirements into a coherent multi-step application experience using our shared components.",
+    "should_trigger": true
+  },
+  {
+    "query": "The dashboard is a generic collection of cards. Redesign the workflow around the user's actual decision process.",
+    "should_trigger": true
+  },
+  {
+    "query": "Change the button border radius from 6px to 8px.",
+    "should_trigger": false
+  },
+  {
+    "query": "Review this completed design and list its most serious usability problems without changing it.",
+    "should_trigger": false
+  },
+  {
+    "query": "Fix the TypeScript error in the existing form component.",
+    "should_trigger": false
+  }
+]

@@ -1,0 +1,27 @@
+{
+  "name": "ai-native-product-lab",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "pnpm@9.15.0",
+  "scripts": {
+    "dev": "turbo dev",
+    "build": "turbo build",
+    "create:product": "node generators/create-product/src/index.mjs",
+    "test:create-product": "node --test generators/create-product/test/*.test.mjs",
+    "validate:agent-system": "node scripts/validate-agent-system.mjs",
+    "validate:architecture": "node scripts/validate-architecture.mjs",
+    "validate:projects": "node scripts/validate-projects.mjs",
+    "validate:skills": "python3 scripts/validate-skills.py",
+    "check": "pnpm validate:architecture && pnpm validate:agent-system && pnpm validate:skills && pnpm validate:projects && pnpm test:create-product && pnpm lint && pnpm typecheck",
+    "lint": "turbo lint",
+    "test": "pnpm test:create-product",
+    "typecheck": "turbo typecheck",
+    "format": "turbo format",
+    "clean": "turbo clean"
+  },
+  "devDependencies": {
+    "prettier": "^3.3.3",
+    "turbo": "^2.1.3",
+    "typescript": "^5.6.3"
+  }
+}

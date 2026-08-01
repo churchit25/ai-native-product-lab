@@ -1,0 +1,26 @@
+[
+  {
+    "query": "Synthesize these interview notes, support tickets, and usage signals into prioritized customer needs while keeping contradictions visible.",
+    "should_trigger": true
+  },
+  {
+    "query": "Turn this evidence-backed need into a concrete jobs-to-be-done framing with current alternatives and switching forces.",
+    "should_trigger": true
+  },
+  {
+    "query": "Frame a bounded opportunity from this customer problem, including the outcome hypothesis, evidence gaps, assumptions, and defer list.",
+    "should_trigger": true
+  },
+  {
+    "query": "Generate three differentiated product concepts and recommend which one we should prototype.",
+    "should_trigger": false
+  },
+  {
+    "query": "Design the end-to-end application workflow for the approved concept.",
+    "should_trigger": false
+  },
+  {
+    "query": "Create a usability test plan for this functioning prototype.",
+    "should_trigger": false
+  }
+]

@@ -1,0 +1,12 @@
+# Canonical Product Lab architecture requires repository-owner review.
+/AGENTS.md @churchit25
+/product-lab.json @churchit25
+/package.json @churchit25
+/pnpm-workspace.yaml @churchit25
+/turbo.json @churchit25
+/.agents/ @churchit25
+/packages/ @churchit25
+/templates/ @churchit25
+/generators/ @churchit25
+/migrations/ @churchit25
+/scripts/ @churchit25

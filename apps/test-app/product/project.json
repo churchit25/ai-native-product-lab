@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 2,
+  "slug": "test-app",
+  "name": "Test App",
+  "projectType": "architecture-proof",
+  "description": "Generated project shell used to verify the Product Lab creation and localization contract.",
+  "keywords": ["architecture proof", "project creation", "product lab"],
+  "createdAt": "2026-07-14",
+  "updatedAt": "2026-07-17",
+  "projectStatus": "active",
+  "lifecycleStage": "opportunity-framing",
+  "currentGate": "initiation",
+  "prototypeStatus": "not-started",
+  "validationStatus": "not-started",
+  "nextAction": "Provide the customer, problem, and hypothesis before solution generation.",
+  "cardImage": null,
+  "initiation": {
+    "customerStatus": "missing",
+    "customerSummary": "",
+    "problemStatus": "missing",
+    "problemSummary": "",
+    "hypothesisStatus": "missing",
+    "hypothesisSummary": ""
+  },
+  "run": {
+    "command": "pnpm --filter test-app dev",
+    "port": 3101,
+    "localUrl": "http://localhost:3101",
+    "deployedUrl": null
+  },
+  "links": {
+    "coversheet": "/",
+    "prototype": null,
+    "packageReadme": "product/README.md",
+    "brief": "product/brief.md",
+    "evidence": "product/evidence/evidence-log.md",
+    "decisions": "product/decisions/decision-log.md",
+    "validation": "product/validation/validation-plan.md",
+    "findings": "product/validation/findings.md"
+  }
+}

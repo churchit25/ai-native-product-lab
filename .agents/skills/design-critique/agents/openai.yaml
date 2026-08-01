@@ -1,0 +1,4 @@
+interface:
+  display_name: "Design Critique"
+  short_description: "Critique product experience quality"
+  default_prompt: "Use $design-critique to independently review this experience against its product context."

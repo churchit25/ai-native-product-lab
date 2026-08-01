@@ -1,0 +1,26 @@
+[
+  {
+    "query": "Independently critique this prototype against the product brief and prioritize the issues that could invalidate testing.",
+    "should_trigger": true
+  },
+  {
+    "query": "Review the new workflow for coherence, usability, differentiation, and scope drift before we call it ready.",
+    "should_trigger": true
+  },
+  {
+    "query": "Give me a severity-ranked design review of the implemented intake experience without changing the code.",
+    "should_trigger": true
+  },
+  {
+    "query": "Design a new workspace from these requirements.",
+    "should_trigger": false
+  },
+  {
+    "query": "Check this form specifically for WCAG and keyboard accessibility failures.",
+    "should_trigger": false
+  },
+  {
+    "query": "Update the loading spinner color to use the brand token.",
+    "should_trigger": false
+  }
+]
