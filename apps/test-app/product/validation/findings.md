@@ -15,15 +15,15 @@ Do not complete this artifact before research occurs. Record what happened witho
 
 ## Observations
 
-| ID    | Observation                              | Participant or source | Related task or signal |
-| ----- | ---------------------------------------- | --------------------- | ---------------------- |
-| O-001 | [What was directly observed or reported] | [Source]              | [Task or signal]       |
+| ID      | Observation                              | Participant or source | Related task or signal |
+| ------- | ---------------------------------------- | --------------------- | ---------------------- |
+| OBS-001 | [What was directly observed or reported] | [Source]              | [Task or signal]       |
 
 ## Interpretations
 
 | ID    | Interpretation                   | Supporting observation IDs | Confidence and alternative explanation |
 | ----- | -------------------------------- | -------------------------- | -------------------------------------- |
-| I-001 | [What the observations may mean] | [O-001]                    | [Limits or competing interpretation]   |
+| I-001 | [What the observations may mean] | [OBS-001]                  | [Limits or competing interpretation]   |
 
 ## Decision readout
 

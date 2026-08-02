@@ -24,22 +24,32 @@ const architecture = existsSync(architecturePath)
 
 if (architecture) {
   if (!/^\d+\.\d+\.\d+$/.test(architecture.architectureVersion ?? "")) {
-    errors.push("product-lab.json architectureVersion must use semantic versioning.");
+    errors.push(
+      "product-lab.json architectureVersion must use semantic versioning.",
+    );
   }
   if (!Number.isInteger(architecture.projectSchemaVersion)) {
     errors.push("product-lab.json projectSchemaVersion must be an integer.");
   }
   if (!Number.isInteger(architecture.minimumProjectSchemaVersion)) {
-    errors.push("product-lab.json minimumProjectSchemaVersion must be an integer.");
+    errors.push(
+      "product-lab.json minimumProjectSchemaVersion must be an integer.",
+    );
   }
-  if (architecture.minimumProjectSchemaVersion > architecture.projectSchemaVersion) {
-    errors.push("minimumProjectSchemaVersion cannot exceed projectSchemaVersion.");
+  if (
+    architecture.minimumProjectSchemaVersion > architecture.projectSchemaVersion
+  ) {
+    errors.push(
+      "minimumProjectSchemaVersion cannot exceed projectSchemaVersion.",
+    );
   }
   if (architecture.canonicalBranch !== "main") {
     errors.push("The canonical Product Lab branch must be main.");
   }
   if (architecture.workspaceType !== "public-canonical") {
-    errors.push("This repository must identify as the public-canonical workspace.");
+    errors.push(
+      "This repository must identify as the public-canonical workspace.",
+    );
   }
 }
 
@@ -70,8 +80,53 @@ if (architecture) {
     );
   }
 
+  const identifierGuide = join(root, "docs", "product-identifiers.md");
+  if (!existsSync(identifierGuide)) {
+    errors.push("Missing canonical docs/product-identifiers.md.");
+  }
+
+  const templateBrief = readFileSync(
+    join(root, "templates", "product-app", "product", "brief.md"),
+    "utf8",
+  );
+  for (const identifier of ["O-001", "PO-001", "LO-001"]) {
+    if (!templateBrief.includes(identifier)) {
+      errors.push(`Canonical product brief must include ${identifier}.`);
+    }
+  }
+
+  const findingsPaths = [
+    join(
+      root,
+      "templates",
+      "product-app",
+      "product",
+      "validation",
+      "findings.md",
+    ),
+    ...manifests.map((manifestPath) =>
+      join(manifestPath, "..", "validation", "findings.md"),
+    ),
+  ];
+  for (const findingsPath of findingsPaths) {
+    if (!existsSync(findingsPath)) continue;
+    const findings = readFileSync(findingsPath, "utf8");
+    const label = findingsPath.replace(`${root}/`, "");
+    if (!/\bOBS-\d{3,}\b/.test(findings)) {
+      errors.push(`${label} must use OBS-* for validation observations.`);
+    }
+    if (/^\|\s*O-\d{3,}\s*\|/m.test(findings)) {
+      errors.push(
+        `${label} uses O-* for an observation; O-* is reserved for outcomes.`,
+      );
+    }
+  }
+
   for (const manifestPath of manifests) {
-    const manifest = readJson(manifestPath, manifestPath.replace(`${root}/`, ""));
+    const manifest = readJson(
+      manifestPath,
+      manifestPath.replace(`${root}/`, ""),
+    );
     if (!manifest) continue;
     if (
       manifest.schemaVersion < architecture.minimumProjectSchemaVersion ||
@@ -86,6 +141,17 @@ if (architecture) {
 
 if (!existsSync(join(root, "migrations", "product-lab", "README.md"))) {
   errors.push("Missing Product Lab architecture migration contract.");
+}
+
+for (const migrationPath of [
+  join(root, "migrations", "product-lab", "1.0.0-to-1.1.0", "README.md"),
+  join(root, "migrations", "product-lab", "1.0.0-to-1.1.0", "migrate.mjs"),
+]) {
+  if (!existsSync(migrationPath)) {
+    errors.push(
+      `Missing Product Lab 1.0.0-to-1.1.0 identifier migration artifact ${migrationPath.replace(`${root}/`, "")}.`,
+    );
+  }
 }
 
 if (errors.length) {

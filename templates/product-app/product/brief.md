@@ -47,9 +47,9 @@ Critical job tasks describe customer progress, not interface steps or features.
 
 ### Outcome model
 
-- **Customer job outcome:** [Progress independent of any proposed solution]
-- **Prototype outcome:** [What a selected mechanism must make possible or believable]
-- **Learning outcome:** [What evidence should change the next human decision]
+- **O-001 — Customer job outcome:** [Progress independent of any proposed solution]
+- **PO-001 — Prototype outcome:** [What a selected mechanism must make possible or believable]
+- **LO-001 — Learning outcome:** [What evidence should change the next human decision]
 
 ## Evidence summary
 
