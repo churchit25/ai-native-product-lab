@@ -52,6 +52,7 @@ docs/
   mcp-access-governance.md
   decision-system.md
   evidence-model.md
+  product-identifiers.md
   validation-model.md
   measurement-model.md
   repo-structure.md

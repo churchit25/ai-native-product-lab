@@ -62,6 +62,8 @@ test("creates a localized pre-solution project from human inputs", async (contex
     findings,
     /Do not complete this artifact before research occurs/,
   );
+  assert.match(findings, /OBS-001/);
+  assert.doesNotMatch(findings, /\| O-001 \|/);
 
   const packageIndex = await readFile(
     path.join(result.target, "product", "README.md"),
@@ -80,6 +82,9 @@ test("creates a localized pre-solution project from human inputs", async (contex
   );
   assert.match(brief, /\*\*Job ID:\*\* J-001/);
   assert.match(brief, /CT-001/);
+  assert.match(brief, /O-001 — Customer job outcome/);
+  assert.match(brief, /PO-001 — Prototype outcome/);
+  assert.match(brief, /LO-001 — Learning outcome/);
 
   const evidenceLog = await readFile(
     path.join(result.target, "product", "evidence", "evidence-log.md"),

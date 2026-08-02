@@ -73,3 +73,12 @@ This public record contains the durable decisions consumers need to understand a
 - **Status:** Accepted
 - **Decision:** The public Product Lab `main` branch is the sole canonical architecture authority. Solo and consulting monorepos are private downstream workspaces synchronized through reviewed pull requests. Reusable downstream improvements return through sanitized public pull requests after ownership review.
 - **Rationale:** Repository separation provides confidentiality while one upstream authority, migration system, and regression-gated propagation path prevent architectural drift.
+
+## PL-013: Use distinct identifiers for outcomes and validation observations
+
+- **Status:** Accepted
+- **Date:** 2026-08-02
+- **Decision:** Reserve `O-*` for customer-job outcomes, `PO-*` for prototype outcomes, and `LO-*` for learning outcomes. Use `OBS-*` for direct validation observations and retain `I-*` for interpretations. Publish the identifier contract in `docs/product-identifiers.md`, update the canonical template and all governed public projects, and provide a mechanical migration for downstream findings files.
+- **Rationale:** The prior template used `O-*` for both intended outcomes and validation observations, making cross-file trace references ambiguous. Distinct prefixes preserve the separation between intended change, what research directly records, and what the team infers.
+- **Tradeoffs:** Existing findings files must rename observation IDs and their local interpretation references. Customer-outcome references remain unchanged, minimizing migration impact.
+- **Follow-up:** Release architecture version 1.1.0 and require downstream workspaces to run `migrations/product-lab/1.0.0-to-1.1.0/migrate.mjs` before validation.

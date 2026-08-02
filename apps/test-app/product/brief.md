@@ -44,9 +44,9 @@ Critical job tasks describe customer progress, not interface steps or features. 
 
 ### Outcome model
 
-- **Customer job outcome:** Unresolved
-- **Prototype outcome:** Unresolved
-- **Learning outcome:** Clarify the initiation inputs and determine whether a bounded customer job can be framed.
+- **O-001 — Customer job outcome:** Unresolved
+- **PO-001 — Prototype outcome:** Unresolved
+- **LO-001 — Learning outcome:** Clarify the initiation inputs and determine whether a bounded customer job can be framed.
 
 ## Evidence summary
 
